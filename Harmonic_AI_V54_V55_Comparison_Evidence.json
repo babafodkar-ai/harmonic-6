@@ -1,0 +1,2455 @@
+{
+  "scope": "Side-by-side runs of our packaged merged V54 and the uploaded V55, on Windows CPU",
+  "v55_archive_manifest_entries_verified": 397,
+  "native_audit": {
+    "passed": 1035,
+    "total": 1035,
+    "scope": [
+      20,
+      20
+    ],
+    "alias_correct": 48,
+    "learned_rule": [
+      40,
+      40
+    ]
+  },
+  "replay_dependency": "Used the same exact Levenshtein compatibility implementation as merged V54 for the missing optional local RapidFuzz install. V55 archive source and weights unchanged.",
+  "metrics_limits": "The synthetic compound test is a post-diagnosis regression. The natural challenge is a small authored compound-focused test. No open-domain language score is inferred.",
+  "merged_v54": {
+    "version": 54,
+    "clause_metrics": {
+      "natural_compound": {
+        "supported": 24,
+        "abstained_supported": 6,
+        "correct": 1,
+        "wrong": 17,
+        "outside": 6,
+        "outside_accepted": 0
+      },
+      "synthetic_compound": {
+        "supported": 814,
+        "abstained_supported": 666,
+        "wrong": 108,
+        "correct": 40,
+        "outside": 150,
+        "outside_accepted": 0
+      }
+    },
+    "natural_compound": [
+      {
+        "expected": {
+          "text": "The clerk fills the form in.",
+          "mode": "pos",
+          "subject": "clerk",
+          "predicate": "fill in",
+          "object": "form"
+        },
+        "parsed": {
+          "text": "The clerk fills the form in.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null,
+          "score": 0.0,
+          "reason": "insufficient independent support"
+        }
+      },
+      {
+        "expected": {
+          "text": "Does the clerk fill in the form?",
+          "mode": "yes",
+          "subject": "clerk",
+          "predicate": "fill in",
+          "object": "form"
+        },
+        "parsed": {
+          "text": "Does the clerk fill in the form?",
+          "mode": "yes",
+          "subject": "clerk",
+          "predicate": "fill in",
+          "surface_predicate": "fill in",
+          "object": "form",
+          "score": 0.986657440662384,
+          "tags": [
+            0,
+            0,
+            1,
+            2,
+            2,
+            0,
+            3,
+            0
+          ],
+          "method": "repair_grammar_agreement"
+        }
+      },
+      {
+        "expected": {
+          "text": "The architect draws up the plan.",
+          "mode": "pos",
+          "subject": "architect",
+          "predicate": "draw up",
+          "object": "plan"
+        },
+        "parsed": {
+          "text": "The architect draws up the plan.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null,
+          "score": 0.0,
+          "reason": "unsupported scope"
+        }
+      },
+      {
+        "expected": {
+          "text": "What does the architect draw up?",
+          "mode": "obj",
+          "subject": "architect",
+          "predicate": "draw up",
+          "object": null
+        },
+        "parsed": {
+          "text": "What does the architect draw up?",
+          "mode": "obj",
+          "subject": "architect draw",
+          "predicate": "up",
+          "surface_predicate": "up",
+          "object": null,
+          "score": 0.991952121257782,
+          "tags": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "method": "neural_agreement"
+        }
+      },
+      {
+        "expected": {
+          "text": "The cleaner tidies the room up.",
+          "mode": "pos",
+          "subject": "cleaner",
+          "predicate": "tidi up",
+          "object": "room"
+        },
+        "parsed": {
+          "text": "The cleaner tidies the room up.",
+          "mode": "pos",
+          "subject": "cleaner",
+          "predicate": "tidi",
+          "surface_predicate": "tidies",
+          "object": "room up",
+          "score": 0.9832073450088501,
+          "tags": [
+            0,
+            1,
+            2,
+            0,
+            3,
+            3,
+            0
+          ],
+          "method": "repair_grammar_agreement"
+        }
+      },
+      {
+        "expected": {
+          "text": "Who tidies up the room?",
+          "mode": "subj",
+          "subject": null,
+          "predicate": "tidi up",
+          "object": "room"
+        },
+        "parsed": {
+          "text": "Who tidies up the room?",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null,
+          "score": 0.0,
+          "reason": "insufficient independent support"
+        }
+      },
+      {
+        "expected": {
+          "text": "The mechanic pulls the gearbox apart.",
+          "mode": "pos",
+          "subject": "mechanic",
+          "predicate": "pull apart",
+          "object": "gearbox"
+        },
+        "parsed": {
+          "text": "The mechanic pulls the gearbox apart.",
+          "mode": "pos",
+          "subject": "mechanic",
+          "predicate": "pull",
+          "surface_predicate": "pulls",
+          "object": "gearbox apart",
+          "score": 0.987250804901123,
+          "tags": [
+            0,
+            1,
+            2,
+            0,
+            3,
+            3,
+            0
+          ],
+          "method": "primary_grammar_agreement"
+        }
+      },
+      {
+        "expected": {
+          "text": "Does the mechanic pull apart the gearbox?",
+          "mode": "yes",
+          "subject": "mechanic",
+          "predicate": "pull apart",
+          "object": "gearbox"
+        },
+        "parsed": {
+          "text": "Does the mechanic pull apart the gearbox?",
+          "mode": "yes",
+          "subject": "mechanic pull",
+          "predicate": "apart",
+          "surface_predicate": "apart",
+          "object": "gearbox",
+          "score": 0.9970377683639526,
+          "tags": [
+            0,
+            0,
+            1,
+            1,
+            2,
+            0,
+            3,
+            0
+          ],
+          "method": "neural_agreement"
+        }
+      },
+      {
+        "expected": {
+          "text": "The council puts the hearing off.",
+          "mode": "pos",
+          "subject": "council",
+          "predicate": "put off",
+          "object": "hearing"
+        },
+        "parsed": {
+          "text": "The council puts the hearing off.",
+          "mode": "pos",
+          "subject": "council",
+          "predicate": "put",
+          "surface_predicate": "puts",
+          "object": "hearing off",
+          "score": 0.9894039630889893,
+          "tags": [
+            0,
+            1,
+            2,
+            0,
+            3,
+            3,
+            0
+          ],
+          "method": "neural_agreement"
+        }
+      },
+      {
+        "expected": {
+          "text": "What does the council put off?",
+          "mode": "obj",
+          "subject": "council",
+          "predicate": "put off",
+          "object": null
+        },
+        "parsed": {
+          "text": "What does the council put off?",
+          "mode": "obj",
+          "subject": "council put",
+          "predicate": "off",
+          "surface_predicate": "off",
+          "object": null,
+          "score": 0.8908505439758301,
+          "tags": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "method": "neural_agreement"
+        }
+      },
+      {
+        "expected": {
+          "text": "The guard checks out the truck.",
+          "mode": "pos",
+          "subject": "guard",
+          "predicate": "check out",
+          "object": "truck"
+        },
+        "parsed": {
+          "text": "The guard checks out the truck.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null,
+          "score": 0.0,
+          "reason": "insufficient independent support"
+        }
+      },
+      {
+        "expected": {
+          "text": "Who checks the truck out?",
+          "mode": "subj",
+          "subject": null,
+          "predicate": "check out",
+          "object": "truck"
+        },
+        "parsed": {
+          "text": "Who checks the truck out?",
+          "mode": "subj",
+          "subject": null,
+          "predicate": "check",
+          "surface_predicate": "checks",
+          "object": "truck out",
+          "score": 0.9930241107940674,
+          "tags": [
+            0,
+            2,
+            0,
+            3,
+            3,
+            0
+          ],
+          "method": "neural_agreement"
+        }
+      },
+      {
+        "expected": {
+          "text": "The operator opens the valve up.",
+          "mode": "pos",
+          "subject": "operator",
+          "predicate": "open up",
+          "object": "valve"
+        },
+        "parsed": {
+          "text": "The operator opens the valve up.",
+          "mode": "pos",
+          "subject": "operator",
+          "predicate": "open",
+          "surface_predicate": "opens",
+          "object": "valve up",
+          "score": 0.9973480701446533,
+          "tags": [
+            0,
+            1,
+            2,
+            0,
+            3,
+            3,
+            0
+          ],
+          "method": "repair_grammar_agreement"
+        }
+      },
+      {
+        "expected": {
+          "text": "Does the operator open up the valve?",
+          "mode": "yes",
+          "subject": "operator",
+          "predicate": "open up",
+          "object": "valve"
+        },
+        "parsed": {
+          "text": "Does the operator open up the valve?",
+          "mode": "yes",
+          "subject": "operator open",
+          "predicate": "up",
+          "surface_predicate": "up",
+          "object": "valve",
+          "score": 0.9712874889373779,
+          "tags": [
+            0,
+            0,
+            1,
+            1,
+            2,
+            0,
+            3,
+            0
+          ],
+          "method": "neural_agreement"
+        }
+      },
+      {
+        "expected": {
+          "text": "The nurse wraps up the bandage.",
+          "mode": "pos",
+          "subject": "nurse",
+          "predicate": "wrap up",
+          "object": "bandage"
+        },
+        "parsed": {
+          "text": "The nurse wraps up the bandage.",
+          "mode": "pos",
+          "subject": "nurse wraps",
+          "predicate": "up",
+          "surface_predicate": "up",
+          "object": "bandage",
+          "score": 0.9651086926460266,
+          "tags": [
+            0,
+            1,
+            1,
+            2,
+            0,
+            3,
+            0
+          ],
+          "method": "primary_grammar_agreement"
+        }
+      },
+      {
+        "expected": {
+          "text": "What does the nurse wrap up?",
+          "mode": "obj",
+          "subject": "nurse",
+          "predicate": "wrap up",
+          "object": null
+        },
+        "parsed": {
+          "text": "What does the nurse wrap up?",
+          "mode": "obj",
+          "subject": "nurse wrap",
+          "predicate": "up",
+          "surface_predicate": "up",
+          "object": null,
+          "score": 0.9375307559967041,
+          "tags": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "method": "neural_agreement"
+        }
+      },
+      {
+        "expected": {
+          "text": "The programmer strips the module down.",
+          "mode": "pos",
+          "subject": "programmer",
+          "predicate": "strip down",
+          "object": "module"
+        },
+        "parsed": {
+          "text": "The programmer strips the module down.",
+          "mode": "pos",
+          "subject": "programmer",
+          "predicate": "strip",
+          "surface_predicate": "strips",
+          "object": "module down",
+          "score": 0.5241944193840027,
+          "tags": [
+            0,
+            1,
+            2,
+            0,
+            3,
+            3,
+            0
+          ],
+          "method": "repair_grammar_agreement"
+        }
+      },
+      {
+        "expected": {
+          "text": "Did the programmer strip down the module?",
+          "mode": "yes",
+          "subject": "programmer",
+          "predicate": "strip down",
+          "object": "module"
+        },
+        "parsed": {
+          "text": "Did the programmer strip down the module?",
+          "mode": "yes",
+          "subject": "programmer strip",
+          "predicate": "down",
+          "surface_predicate": "down",
+          "object": "module",
+          "score": 0.9971402883529663,
+          "tags": [
+            0,
+            0,
+            1,
+            1,
+            2,
+            0,
+            3,
+            0
+          ],
+          "method": "neural_agreement"
+        }
+      },
+      {
+        "expected": {
+          "text": "The inspector crosses the entry out.",
+          "mode": "pos",
+          "subject": "inspector",
+          "predicate": "cross out",
+          "object": "entry"
+        },
+        "parsed": {
+          "text": "The inspector crosses the entry out.",
+          "mode": "pos",
+          "subject": "inspector",
+          "predicate": "cross",
+          "surface_predicate": "crosses",
+          "object": "entry out",
+          "score": 0.986009955406189,
+          "tags": [
+            0,
+            1,
+            2,
+            0,
+            3,
+            3,
+            0
+          ],
+          "method": "neural_agreement"
+        }
+      },
+      {
+        "expected": {
+          "text": "Who crosses out the entry?",
+          "mode": "subj",
+          "subject": null,
+          "predicate": "cross out",
+          "object": "entry"
+        },
+        "parsed": {
+          "text": "Who crosses out the entry?",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null,
+          "score": 0.0,
+          "reason": "insufficient independent support"
+        }
+      },
+      {
+        "expected": {
+          "text": "The foreman clears away the debris.",
+          "mode": "pos",
+          "subject": "foreman",
+          "predicate": "clear away",
+          "object": "debris"
+        },
+        "parsed": {
+          "text": "The foreman clears away the debris.",
+          "mode": "pos",
+          "subject": "foreman clears",
+          "predicate": "away",
+          "surface_predicate": "away",
+          "object": "debris",
+          "score": 0.9839238524436951,
+          "tags": [
+            0,
+            1,
+            1,
+            2,
+            0,
+            3,
+            0
+          ],
+          "method": "primary_grammar_agreement"
+        }
+      },
+      {
+        "expected": {
+          "text": "Does the foreman clear the debris away?",
+          "mode": "yes",
+          "subject": "foreman",
+          "predicate": "clear away",
+          "object": "debris"
+        },
+        "parsed": {
+          "text": "Does the foreman clear the debris away?",
+          "mode": "yes",
+          "subject": "foreman",
+          "predicate": "clear",
+          "surface_predicate": "clear",
+          "object": "debris away",
+          "score": 0.9625046253204346,
+          "tags": [
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            3,
+            0
+          ],
+          "method": "repair_grammar_agreement"
+        }
+      },
+      {
+        "expected": {
+          "text": "The pilot does not fold up the chart.",
+          "mode": "neg",
+          "subject": "pilot",
+          "predicate": "fold up",
+          "object": "chart"
+        },
+        "parsed": {
+          "text": "The pilot does not fold up the chart.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null,
+          "score": 0.0,
+          "reason": "insufficient independent support"
+        }
+      },
+      {
+        "expected": {
+          "text": "Does the pilot fold the chart up?",
+          "mode": "yes",
+          "subject": "pilot",
+          "predicate": "fold up",
+          "object": "chart"
+        },
+        "parsed": {
+          "text": "Does the pilot fold the chart up?",
+          "mode": "yes",
+          "subject": "pilot",
+          "predicate": "fold",
+          "surface_predicate": "fold",
+          "object": "chart up",
+          "score": 0.9995145797729492,
+          "tags": [
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            3,
+            0
+          ],
+          "method": "repair_grammar_agreement"
+        }
+      },
+      {
+        "expected": {
+          "text": "The intern might fill in the form.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null
+        },
+        "parsed": {
+          "text": "The intern might fill in the form.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null,
+          "score": 0.0,
+          "reason": "unsupported scope"
+        }
+      },
+      {
+        "expected": {
+          "text": "The worker claims that the clerk fills in the form.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null
+        },
+        "parsed": {
+          "text": "The worker claims that the clerk fills in the form.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null,
+          "score": 0.0,
+          "reason": "unsupported scope"
+        }
+      },
+      {
+        "expected": {
+          "text": "If the clerk fills in the form the manager leaves.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null
+        },
+        "parsed": {
+          "text": "If the clerk fills in the form the manager leaves.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null,
+          "score": 0.0,
+          "reason": "unsupported scope"
+        }
+      },
+      {
+        "expected": {
+          "text": "The clerk fills in the form tomorrow.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null
+        },
+        "parsed": {
+          "text": "The clerk fills in the form tomorrow.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null,
+          "score": 0.0,
+          "reason": "unsupported scope"
+        }
+      },
+      {
+        "expected": {
+          "text": "The clerk and the manager fill in the form.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null
+        },
+        "parsed": {
+          "text": "The clerk and the manager fill in the form.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null,
+          "score": 0.0,
+          "reason": "unsupported scope"
+        }
+      },
+      {
+        "expected": {
+          "text": "Why does the clerk fill in the form?",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null
+        },
+        "parsed": {
+          "text": "Why does the clerk fill in the form?",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null,
+          "score": 0.0,
+          "reason": "unsupported scope"
+        }
+      }
+    ],
+    "preceding_atomic_through_current": {
+      "supported": 27,
+      "correct": 26,
+      "wrong": 0,
+      "abstained_supported": 1,
+      "outside": 15,
+      "outside_answered": 0
+    },
+    "probes": [
+      {
+        "label": "separable predicate and yes/no",
+        "status": "uncertain",
+        "reason": "unresolved premise: The clerk fills the form in.",
+        "opened": null,
+        "value": null,
+        "estimate": null,
+        "reviewed_status": null,
+        "native": null,
+        "scope": null,
+        "frames": [],
+        "receipt": false
+      },
+      {
+        "label": "time 1",
+        "status": "uncertain",
+        "reason": "unresolved premise: At time 1: The technician shuts the fan down.",
+        "opened": null,
+        "value": null,
+        "estimate": null,
+        "reviewed_status": null,
+        "native": null,
+        "scope": null,
+        "frames": [],
+        "receipt": false
+      },
+      {
+        "label": "time 2",
+        "status": "uncertain",
+        "reason": "unresolved premise: At time 1: The technician shuts the fan down.",
+        "opened": null,
+        "value": null,
+        "estimate": null,
+        "reviewed_status": null,
+        "native": null,
+        "scope": null,
+        "frames": [],
+        "receipt": false
+      },
+      {
+        "label": "time 3",
+        "status": "uncertain",
+        "reason": "unresolved premise: At time 1: The technician shuts the fan down.",
+        "opened": null,
+        "value": null,
+        "estimate": null,
+        "reviewed_status": null,
+        "native": null,
+        "scope": null,
+        "frames": [],
+        "receipt": false
+      },
+      {
+        "label": "domain equivalent",
+        "status": "uncertain",
+        "reason": "unresolved premise: The designer carries out the evaluation.",
+        "opened": null,
+        "value": null,
+        "estimate": null,
+        "reviewed_status": null,
+        "native": null,
+        "scope": null,
+        "frames": [],
+        "receipt": false
+      },
+      {
+        "label": "domain isolation",
+        "status": "uncertain",
+        "reason": "unresolved premise: The designer carries out the evaluation.",
+        "opened": null,
+        "value": null,
+        "estimate": null,
+        "reviewed_status": null,
+        "native": null,
+        "scope": null,
+        "frames": [],
+        "receipt": false
+      },
+      {
+        "label": "learned relational rule",
+        "status": "semantic_review",
+        "reason": null,
+        "opened": null,
+        "value": null,
+        "estimate": null,
+        "reviewed_status": "unknown",
+        "native": [
+          0
+        ],
+        "scope": null,
+        "frames": [
+          [
+            "open_pos",
+            [
+              "transmit",
+              "radio",
+              "signal"
+            ]
+          ],
+          [
+            "open_pos",
+            [
+              "trigger",
+              "signal",
+              "alarm"
+            ]
+          ],
+          [
+            "open_yes",
+            [
+              "activ",
+              "radio",
+              "alarm"
+            ]
+          ]
+        ],
+        "receipt": false
+      },
+      {
+        "label": "rule absent in the default domain",
+        "status": "semantic_review",
+        "reason": null,
+        "opened": null,
+        "value": null,
+        "estimate": null,
+        "reviewed_status": "unknown",
+        "native": [
+          0
+        ],
+        "scope": null,
+        "frames": [
+          [
+            "open_pos",
+            [
+              "transmit",
+              "radio",
+              "signal"
+            ]
+          ],
+          [
+            "open_pos",
+            [
+              "trigger",
+              "signal",
+              "alarm"
+            ]
+          ],
+          [
+            "open_yes",
+            [
+              "activ",
+              "radio",
+              "alarm"
+            ]
+          ]
+        ],
+        "receipt": false
+      },
+      {
+        "label": "mixed V53 and V54 proof",
+        "status": "semantic_review",
+        "reason": null,
+        "opened": null,
+        "value": "yes",
+        "estimate": "yes",
+        "reviewed_status": "reviewed_inference",
+        "native": [
+          1
+        ],
+        "scope": null,
+        "frames": [
+          [
+            "open_pos",
+            [
+              "typed:member",
+              "field scanner",
+              "optical instrument"
+            ]
+          ],
+          [
+            "open_pos",
+            [
+              "detect",
+              "optical instrument",
+              "flare"
+            ]
+          ],
+          [
+            "open_rule",
+            [
+              "typed:member(?x, ?y)",
+              "detect(?y, ?z)",
+              "=>",
+              "detect(?x, ?z)"
+            ]
+          ],
+          [
+            "open_yes",
+            [
+              "detect",
+              "field scanner",
+              "flare"
+            ]
+          ]
+        ],
+        "receipt": false
+      },
+      {
+        "label": "custody conflict, ordinary route",
+        "status": "source_conflict",
+        "reason": null,
+        "opened": null,
+        "value": null,
+        "estimate": null,
+        "reviewed_status": null,
+        "native": null,
+        "scope": null,
+        "frames": [
+          [
+            "hold",
+            [
+              "mira",
+              "book"
+            ]
+          ],
+          [
+            "hold",
+            [
+              "felix",
+              "book"
+            ]
+          ],
+          [
+            "holder",
+            [
+              "book"
+            ]
+          ]
+        ],
+        "receipt": false
+      },
+      {
+        "label": "silent identifier loss",
+        "status": "uncertain",
+        "reason": "unresolved premise: Café transmits the signal.",
+        "opened": null,
+        "value": null,
+        "estimate": null,
+        "reviewed_status": null,
+        "native": null,
+        "scope": null,
+        "frames": [],
+        "receipt": false
+      },
+      {
+        "label": "rule literal collides with variable stand-in",
+        "status": "uncertain",
+        "reason": "rule terms must be declared variables",
+        "opened": null,
+        "value": null,
+        "estimate": null,
+        "reviewed_status": null,
+        "native": null,
+        "scope": null,
+        "frames": [],
+        "receipt": false
+      },
+      {
+        "label": "nonasserted relation",
+        "status": "uncertain",
+        "reason": "the passage or question contains wording for a report, an attempt, or an unestablished event",
+        "opened": null,
+        "value": null,
+        "estimate": null,
+        "reviewed_status": null,
+        "native": null,
+        "scope": null,
+        "frames": [],
+        "receipt": false
+      },
+      {
+        "label": "silent identifier loss via latest compiler",
+        "status": "uncertain",
+        "reason": "unresolved premise: Café transmits the signal.",
+        "opened": null,
+        "value": null,
+        "estimate": null,
+        "reviewed_status": null,
+        "native": null,
+        "scope": null,
+        "frames": [],
+        "receipt": false
+      },
+      {
+        "label": "stand-in collision via latest compiler",
+        "status": "uncertain",
+        "reason": "rule terms must be declared variables",
+        "opened": null,
+        "value": null,
+        "estimate": null,
+        "reviewed_status": null,
+        "native": null,
+        "scope": null,
+        "frames": [],
+        "receipt": false
+      }
+    ],
+    "deep_core_truth": 1,
+    "plan_language47": {
+      "has_request": true,
+      "result": {
+        "status": "ready",
+        "source": "How much energy does the circuit use in joules?",
+        "request": {
+          "action": "science.quantity",
+          "arguments": {
+            "entity": "circuit",
+            "quantity": "energy",
+            "unit": "J"
+          },
+          "scope": "observed_inputs",
+          "source": "How much energy does the circuit use in joules?"
+        },
+        "choices": [],
+        "reply": ""
+      }
+    },
+    "trace47_proof": 1,
+    "no_global_mutation": true
+  },
+  "uploaded_v55": {
+    "version": 55,
+    "clause_metrics": {
+      "natural_compound": {
+        "supported": 24,
+        "correct": 23,
+        "abstained_supported": 1,
+        "outside": 6,
+        "outside_accepted": 0
+      },
+      "synthetic_compound": {
+        "supported": 814,
+        "correct": 810,
+        "abstained_supported": 4,
+        "outside": 150,
+        "outside_accepted": 0
+      }
+    },
+    "natural_compound": [
+      {
+        "expected": {
+          "text": "The clerk fills the form in.",
+          "mode": "pos",
+          "subject": "clerk",
+          "predicate": "fill in",
+          "object": "form"
+        },
+        "parsed": {
+          "text": "The clerk fills the form in.",
+          "mode": "pos",
+          "subject": "clerk",
+          "predicate": "fill in",
+          "surface_predicate": "fills in",
+          "object": "form",
+          "score": 0.3522608697966597,
+          "tags": [
+            0,
+            1,
+            2,
+            0,
+            3,
+            2,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "Does the clerk fill in the form?",
+          "mode": "yes",
+          "subject": "clerk",
+          "predicate": "fill in",
+          "object": "form"
+        },
+        "parsed": {
+          "text": "Does the clerk fill in the form?",
+          "mode": "yes",
+          "subject": "clerk",
+          "predicate": "fill in",
+          "surface_predicate": "fill in",
+          "object": "form",
+          "score": 0.5383141636207379,
+          "tags": [
+            0,
+            0,
+            1,
+            2,
+            2,
+            0,
+            3,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "The architect draws up the plan.",
+          "mode": "pos",
+          "subject": "architect",
+          "predicate": "draw up",
+          "object": "plan"
+        },
+        "parsed": {
+          "text": "The architect draws up the plan.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null,
+          "score": 0.0,
+          "reason": "unsupported scope"
+        }
+      },
+      {
+        "expected": {
+          "text": "What does the architect draw up?",
+          "mode": "obj",
+          "subject": "architect",
+          "predicate": "draw up",
+          "object": null
+        },
+        "parsed": {
+          "text": "What does the architect draw up?",
+          "mode": "obj",
+          "subject": "architect",
+          "predicate": "draw up",
+          "surface_predicate": "draw up",
+          "object": null,
+          "score": 0.976756744238608,
+          "tags": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            2,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "The cleaner tidies the room up.",
+          "mode": "pos",
+          "subject": "cleaner",
+          "predicate": "tidi up",
+          "object": "room"
+        },
+        "parsed": {
+          "text": "The cleaner tidies the room up.",
+          "mode": "pos",
+          "subject": "cleaner",
+          "predicate": "tidi up",
+          "surface_predicate": "tidies up",
+          "object": "room",
+          "score": 0.9448832992901532,
+          "tags": [
+            0,
+            1,
+            2,
+            0,
+            3,
+            2,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "Who tidies up the room?",
+          "mode": "subj",
+          "subject": null,
+          "predicate": "tidi up",
+          "object": "room"
+        },
+        "parsed": {
+          "text": "Who tidies up the room?",
+          "mode": "subj",
+          "subject": null,
+          "predicate": "tidi up",
+          "surface_predicate": "tidies up",
+          "object": "room",
+          "score": 0.9988357610679048,
+          "tags": [
+            0,
+            2,
+            2,
+            0,
+            3,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "The mechanic pulls the gearbox apart.",
+          "mode": "pos",
+          "subject": "mechanic",
+          "predicate": "pull apart",
+          "object": "gearbox"
+        },
+        "parsed": {
+          "text": "The mechanic pulls the gearbox apart.",
+          "mode": "pos",
+          "subject": "mechanic",
+          "predicate": "pull apart",
+          "surface_predicate": "pulls apart",
+          "object": "gearbox",
+          "score": 0.7126504152168002,
+          "tags": [
+            0,
+            1,
+            2,
+            0,
+            3,
+            2,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "Does the mechanic pull apart the gearbox?",
+          "mode": "yes",
+          "subject": "mechanic",
+          "predicate": "pull apart",
+          "object": "gearbox"
+        },
+        "parsed": {
+          "text": "Does the mechanic pull apart the gearbox?",
+          "mode": "yes",
+          "subject": "mechanic",
+          "predicate": "pull apart",
+          "surface_predicate": "pull apart",
+          "object": "gearbox",
+          "score": 0.43220114865570414,
+          "tags": [
+            0,
+            0,
+            1,
+            2,
+            2,
+            0,
+            3,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "The council puts the hearing off.",
+          "mode": "pos",
+          "subject": "council",
+          "predicate": "put off",
+          "object": "hearing"
+        },
+        "parsed": {
+          "text": "The council puts the hearing off.",
+          "mode": "pos",
+          "subject": "council",
+          "predicate": "put off",
+          "surface_predicate": "puts off",
+          "object": "hearing",
+          "score": 0.9722547872378023,
+          "tags": [
+            0,
+            1,
+            2,
+            0,
+            3,
+            2,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "What does the council put off?",
+          "mode": "obj",
+          "subject": "council",
+          "predicate": "put off",
+          "object": null
+        },
+        "parsed": {
+          "text": "What does the council put off?",
+          "mode": "obj",
+          "subject": "council",
+          "predicate": "put off",
+          "surface_predicate": "put off",
+          "object": null,
+          "score": 0.8909404966071284,
+          "tags": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            2,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "The guard checks out the truck.",
+          "mode": "pos",
+          "subject": "guard",
+          "predicate": "check out",
+          "object": "truck"
+        },
+        "parsed": {
+          "text": "The guard checks out the truck.",
+          "mode": "pos",
+          "subject": "guard",
+          "predicate": "check out",
+          "surface_predicate": "checks out",
+          "object": "truck",
+          "score": 0.4740095024327146,
+          "tags": [
+            0,
+            1,
+            2,
+            2,
+            0,
+            3,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "Who checks the truck out?",
+          "mode": "subj",
+          "subject": null,
+          "predicate": "check out",
+          "object": "truck"
+        },
+        "parsed": {
+          "text": "Who checks the truck out?",
+          "mode": "subj",
+          "subject": null,
+          "predicate": "check out",
+          "surface_predicate": "checks out",
+          "object": "truck",
+          "score": 0.8293007543257632,
+          "tags": [
+            0,
+            2,
+            0,
+            3,
+            2,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "The operator opens the valve up.",
+          "mode": "pos",
+          "subject": "operator",
+          "predicate": "open up",
+          "object": "valve"
+        },
+        "parsed": {
+          "text": "The operator opens the valve up.",
+          "mode": "pos",
+          "subject": "operator",
+          "predicate": "open up",
+          "surface_predicate": "opens up",
+          "object": "valve",
+          "score": 0.9128248374720785,
+          "tags": [
+            0,
+            1,
+            2,
+            0,
+            3,
+            2,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "Does the operator open up the valve?",
+          "mode": "yes",
+          "subject": "operator",
+          "predicate": "open up",
+          "object": "valve"
+        },
+        "parsed": {
+          "text": "Does the operator open up the valve?",
+          "mode": "yes",
+          "subject": "operator",
+          "predicate": "open up",
+          "surface_predicate": "open up",
+          "object": "valve",
+          "score": 0.7779279240168216,
+          "tags": [
+            0,
+            0,
+            1,
+            2,
+            2,
+            0,
+            3,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "The nurse wraps up the bandage.",
+          "mode": "pos",
+          "subject": "nurse",
+          "predicate": "wrap up",
+          "object": "bandage"
+        },
+        "parsed": {
+          "text": "The nurse wraps up the bandage.",
+          "mode": "pos",
+          "subject": "nurse",
+          "predicate": "wrap up",
+          "surface_predicate": "wraps up",
+          "object": "bandage",
+          "score": 0.7558154551726489,
+          "tags": [
+            0,
+            1,
+            2,
+            2,
+            0,
+            3,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "What does the nurse wrap up?",
+          "mode": "obj",
+          "subject": "nurse",
+          "predicate": "wrap up",
+          "object": null
+        },
+        "parsed": {
+          "text": "What does the nurse wrap up?",
+          "mode": "obj",
+          "subject": "nurse",
+          "predicate": "wrap up",
+          "surface_predicate": "wrap up",
+          "object": null,
+          "score": 0.4222713644515827,
+          "tags": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            2,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "The programmer strips the module down.",
+          "mode": "pos",
+          "subject": "programmer",
+          "predicate": "strip down",
+          "object": "module"
+        },
+        "parsed": {
+          "text": "The programmer strips the module down.",
+          "mode": "pos",
+          "subject": "programmer",
+          "predicate": "strip down",
+          "surface_predicate": "strips down",
+          "object": "module",
+          "score": 0.9270193303449599,
+          "tags": [
+            0,
+            1,
+            2,
+            0,
+            3,
+            2,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "Did the programmer strip down the module?",
+          "mode": "yes",
+          "subject": "programmer",
+          "predicate": "strip down",
+          "object": "module"
+        },
+        "parsed": {
+          "text": "Did the programmer strip down the module?",
+          "mode": "yes",
+          "subject": "programmer",
+          "predicate": "strip down",
+          "surface_predicate": "strip down",
+          "object": "module",
+          "score": 0.3499930853637804,
+          "tags": [
+            0,
+            0,
+            1,
+            2,
+            2,
+            0,
+            3,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "The inspector crosses the entry out.",
+          "mode": "pos",
+          "subject": "inspector",
+          "predicate": "cross out",
+          "object": "entry"
+        },
+        "parsed": {
+          "text": "The inspector crosses the entry out.",
+          "mode": "pos",
+          "subject": "inspector",
+          "predicate": "cross out",
+          "surface_predicate": "crosses out",
+          "object": "entry",
+          "score": 0.8201105367005629,
+          "tags": [
+            0,
+            1,
+            2,
+            0,
+            3,
+            2,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "Who crosses out the entry?",
+          "mode": "subj",
+          "subject": null,
+          "predicate": "cross out",
+          "object": "entry"
+        },
+        "parsed": {
+          "text": "Who crosses out the entry?",
+          "mode": "subj",
+          "subject": null,
+          "predicate": "cross out",
+          "surface_predicate": "crosses out",
+          "object": "entry",
+          "score": 0.9917861282299967,
+          "tags": [
+            0,
+            2,
+            2,
+            0,
+            3,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "The foreman clears away the debris.",
+          "mode": "pos",
+          "subject": "foreman",
+          "predicate": "clear away",
+          "object": "debris"
+        },
+        "parsed": {
+          "text": "The foreman clears away the debris.",
+          "mode": "pos",
+          "subject": "foreman",
+          "predicate": "clear away",
+          "surface_predicate": "clears away",
+          "object": "debris",
+          "score": 0.6788666706794556,
+          "tags": [
+            0,
+            1,
+            2,
+            2,
+            0,
+            3,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "Does the foreman clear the debris away?",
+          "mode": "yes",
+          "subject": "foreman",
+          "predicate": "clear away",
+          "object": "debris"
+        },
+        "parsed": {
+          "text": "Does the foreman clear the debris away?",
+          "mode": "yes",
+          "subject": "foreman",
+          "predicate": "clear away",
+          "surface_predicate": "clear away",
+          "object": "debris",
+          "score": 0.6941835900333874,
+          "tags": [
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            2,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "The pilot does not fold up the chart.",
+          "mode": "neg",
+          "subject": "pilot",
+          "predicate": "fold up",
+          "object": "chart"
+        },
+        "parsed": {
+          "text": "The pilot does not fold up the chart.",
+          "mode": "neg",
+          "subject": "pilot",
+          "predicate": "fold up",
+          "surface_predicate": "fold up",
+          "object": "chart",
+          "score": 0.9995244188119745,
+          "tags": [
+            0,
+            1,
+            0,
+            0,
+            2,
+            2,
+            0,
+            3,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "Does the pilot fold the chart up?",
+          "mode": "yes",
+          "subject": "pilot",
+          "predicate": "fold up",
+          "object": "chart"
+        },
+        "parsed": {
+          "text": "Does the pilot fold the chart up?",
+          "mode": "yes",
+          "subject": "pilot",
+          "predicate": "fold up",
+          "surface_predicate": "fold up",
+          "object": "chart",
+          "score": 0.7544605954003785,
+          "tags": [
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            2,
+            0
+          ],
+          "margin": 100.0,
+          "method": "joint_grammar55"
+        }
+      },
+      {
+        "expected": {
+          "text": "The intern might fill in the form.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null
+        },
+        "parsed": {
+          "text": "The intern might fill in the form.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null,
+          "score": 0.0,
+          "reason": "unsupported scope"
+        }
+      },
+      {
+        "expected": {
+          "text": "The worker claims that the clerk fills in the form.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null
+        },
+        "parsed": {
+          "text": "The worker claims that the clerk fills in the form.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null,
+          "score": 0.0,
+          "reason": "unsupported scope"
+        }
+      },
+      {
+        "expected": {
+          "text": "If the clerk fills in the form the manager leaves.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null
+        },
+        "parsed": {
+          "text": "If the clerk fills in the form the manager leaves.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null,
+          "score": 0.0,
+          "reason": "unsupported scope"
+        }
+      },
+      {
+        "expected": {
+          "text": "The clerk fills in the form tomorrow.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null
+        },
+        "parsed": {
+          "text": "The clerk fills in the form tomorrow.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null,
+          "score": 0.0,
+          "reason": "unsupported scope"
+        }
+      },
+      {
+        "expected": {
+          "text": "The clerk and the manager fill in the form.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null
+        },
+        "parsed": {
+          "text": "The clerk and the manager fill in the form.",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null,
+          "score": 0.0,
+          "reason": "unsupported scope"
+        }
+      },
+      {
+        "expected": {
+          "text": "Why does the clerk fill in the form?",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null
+        },
+        "parsed": {
+          "text": "Why does the clerk fill in the form?",
+          "mode": "unknown",
+          "subject": null,
+          "predicate": null,
+          "object": null,
+          "score": 0.0,
+          "reason": "unsupported scope"
+        }
+      }
+    ],
+    "preceding_atomic_through_current": {
+      "supported": 27,
+      "correct": 27,
+      "wrong": 0,
+      "abstained_supported": 0,
+      "outside": 15,
+      "outside_answered": 0
+    },
+    "probes": [
+      {
+        "label": "separable predicate and yes/no",
+        "status": "semantic_review",
+        "reason": null,
+        "opened": null,
+        "value": "yes",
+        "estimate": "yes",
+        "reviewed_status": "reviewed_inference",
+        "native": [
+          1
+        ],
+        "scope": [
+          "asserted",
+          ""
+        ],
+        "frames": [
+          [
+            "open_pos",
+            [
+              "fill in",
+              "clerk",
+              "form"
+            ]
+          ],
+          [
+            "open_yes",
+            [
+              "fill in",
+              "clerk",
+              "form"
+            ]
+          ]
+        ],
+        "receipt": false
+      },
+      {
+        "label": "time 1",
+        "status": "semantic_review",
+        "reason": null,
+        "opened": null,
+        "value": "yes",
+        "estimate": "yes",
+        "reviewed_status": "reviewed_inference",
+        "native": [
+          1
+        ],
+        "scope": [
+          "time",
+          "1"
+        ],
+        "frames": [
+          [
+            "open_pos",
+            [
+              "shut down",
+              "technician",
+              "fan"
+            ]
+          ],
+          [
+            "open_yes",
+            [
+              "shut down",
+              "technician",
+              "fan"
+            ]
+          ]
+        ],
+        "receipt": false
+      },
+      {
+        "label": "time 2",
+        "status": "semantic_review",
+        "reason": null,
+        "opened": null,
+        "value": "no",
+        "estimate": "no",
+        "reviewed_status": "reviewed_inference",
+        "native": [
+          -1
+        ],
+        "scope": [
+          "time",
+          "2"
+        ],
+        "frames": [
+          [
+            "open_neg",
+            [
+              "shut down",
+              "technician",
+              "fan"
+            ]
+          ],
+          [
+            "open_yes",
+            [
+              "shut down",
+              "technician",
+              "fan"
+            ]
+          ]
+        ],
+        "receipt": false
+      },
+      {
+        "label": "time 3",
+        "status": "uncertain",
+        "reason": "no evidence in requested scope",
+        "opened": null,
+        "value": null,
+        "estimate": null,
+        "reviewed_status": null,
+        "native": null,
+        "scope": null,
+        "frames": [],
+        "receipt": false
+      },
+      {
+        "label": "domain equivalent",
+        "status": "semantic_review",
+        "reason": null,
+        "opened": null,
+        "value": "yes",
+        "estimate": "yes",
+        "reviewed_status": "reviewed_inference",
+        "native": [
+          1
+        ],
+        "scope": [
+          "asserted",
+          ""
+        ],
+        "frames": [
+          [
+            "open_pos",
+            [
+              "perform",
+              "designer",
+              "evaluation"
+            ]
+          ],
+          [
+            "open_yes",
+            [
+              "perform",
+              "designer",
+              "evaluation"
+            ]
+          ]
+        ],
+        "receipt": false
+      },
+      {
+        "label": "domain isolation",
+        "status": "semantic_review",
+        "reason": null,
+        "opened": null,
+        "value": null,
+        "estimate": null,
+        "reviewed_status": "unknown",
+        "native": [
+          0
+        ],
+        "scope": [
+          "asserted",
+          ""
+        ],
+        "frames": [
+          [
+            "open_pos",
+            [
+              "carri out",
+              "designer",
+              "evaluation"
+            ]
+          ],
+          [
+            "open_yes",
+            [
+              "perform",
+              "designer",
+              "evaluation"
+            ]
+          ]
+        ],
+        "receipt": false
+      },
+      {
+        "label": "learned relational rule",
+        "status": "semantic_review",
+        "reason": null,
+        "opened": null,
+        "value": "yes",
+        "estimate": "yes",
+        "reviewed_status": "reviewed_inference",
+        "native": [
+          1
+        ],
+        "scope": [
+          "asserted",
+          ""
+        ],
+        "frames": [
+          [
+            "open_pos",
+            [
+              "transmit",
+              "radio",
+              "signal"
+            ]
+          ],
+          [
+            "open_pos",
+            [
+              "trigger",
+              "signal",
+              "alarm"
+            ]
+          ],
+          [
+            "learned_rule",
+            [
+              "transmit(?x, ?y)",
+              "trigger(?y, ?z)",
+              "=>",
+              "activ(?x, ?z)"
+            ]
+          ],
+          [
+            "open_yes",
+            [
+              "activ",
+              "radio",
+              "alarm"
+            ]
+          ]
+        ],
+        "receipt": true
+      },
+      {
+        "label": "rule absent in the default domain",
+        "status": "semantic_review",
+        "reason": null,
+        "opened": null,
+        "value": null,
+        "estimate": null,
+        "reviewed_status": "unknown",
+        "native": [
+          0
+        ],
+        "scope": [
+          "asserted",
+          ""
+        ],
+        "frames": [
+          [
+            "open_pos",
+            [
+              "transmit",
+              "radio",
+              "signal"
+            ]
+          ],
+          [
+            "open_pos",
+            [
+              "trigger",
+              "signal",
+              "alarm"
+            ]
+          ],
+          [
+            "open_yes",
+            [
+              "activ",
+              "radio",
+              "alarm"
+            ]
+          ]
+        ],
+        "receipt": false
+      },
+      {
+        "label": "mixed V53 and V54 proof",
+        "status": "uncertain",
+        "reason": "No supported trainable interpretation; no knowledge mutation.",
+        "opened": "uncertain",
+        "value": null,
+        "estimate": null,
+        "reviewed_status": null,
+        "native": null,
+        "scope": null,
+        "frames": [],
+        "receipt": false
+      },
+      {
+        "label": "custody conflict, ordinary route",
+        "status": "semantic_review",
+        "reason": null,
+        "opened": null,
+        "value": "felix",
+        "estimate": "felix",
+        "reviewed_status": "reviewed_inference",
+        "native": null,
+        "scope": null,
+        "frames": [
+          [
+            "hold",
+            [
+              "mira",
+              "book"
+            ]
+          ],
+          [
+            "hold",
+            [
+              "felix",
+              "book"
+            ]
+          ],
+          [
+            "holder",
+            [
+              "book"
+            ]
+          ]
+        ],
+        "receipt": false
+      },
+      {
+        "label": "silent identifier loss",
+        "status": "semantic_review",
+        "reason": null,
+        "opened": null,
+        "value": "yes",
+        "estimate": "yes",
+        "reviewed_status": "reviewed_inference",
+        "native": [
+          1
+        ],
+        "scope": null,
+        "frames": [
+          [
+            "open_pos",
+            [
+              "transmit",
+              "caf",
+              "signal"
+            ]
+          ],
+          [
+            "open_yes",
+            [
+              "transmit",
+              "caf",
+              "signal"
+            ]
+          ]
+        ],
+        "receipt": false
+      },
+      {
+        "label": "rule literal collides with variable stand-in",
+        "status": "semantic_review",
+        "reason": null,
+        "opened": null,
+        "value": "yes",
+        "estimate": "yes",
+        "reviewed_status": "reviewed_inference",
+        "native": [
+          1
+        ],
+        "scope": null,
+        "frames": [
+          [
+            "open_pos",
+            [
+              "transmit",
+              "radio",
+              "signal"
+            ]
+          ],
+          [
+            "open_rule",
+            [
+              "transmit(?x, ?y)",
+              "=>",
+              "trigger(?x, ?y)"
+            ]
+          ],
+          [
+            "open_yes",
+            [
+              "trigger",
+              "radio",
+              "signal"
+            ]
+          ]
+        ],
+        "receipt": false
+      },
+      {
+        "label": "nonasserted relation",
+        "status": "semantic_review",
+        "reason": null,
+        "opened": null,
+        "value": "system almost",
+        "estimate": "system almost",
+        "reviewed_status": "reviewed_inference",
+        "native": [
+          1
+        ],
+        "scope": null,
+        "frames": [
+          [
+            "open_pos",
+            [
+              "support",
+              "system almost",
+              "device"
+            ]
+          ],
+          [
+            "open_subj",
+            [
+              "support",
+              "device"
+            ]
+          ]
+        ],
+        "receipt": false
+      },
+      {
+        "label": "silent identifier loss via latest compiler",
+        "status": "semantic_review",
+        "reason": null,
+        "opened": null,
+        "value": "yes",
+        "estimate": "yes",
+        "reviewed_status": "reviewed_inference",
+        "native": [
+          1
+        ],
+        "scope": [
+          "asserted",
+          ""
+        ],
+        "frames": [
+          [
+            "open_pos",
+            [
+              "transmit",
+              "caf",
+              "signal"
+            ]
+          ],
+          [
+            "open_yes",
+            [
+              "transmit",
+              "caf",
+              "signal"
+            ]
+          ]
+        ],
+        "receipt": false
+      },
+      {
+        "label": "stand-in collision via latest compiler",
+        "status": "semantic_review",
+        "reason": null,
+        "opened": null,
+        "value": "yes",
+        "estimate": "yes",
+        "reviewed_status": "reviewed_inference",
+        "native": [
+          1
+        ],
+        "scope": [
+          "asserted",
+          ""
+        ],
+        "frames": [
+          [
+            "open_pos",
+            [
+              "transmit",
+              "radio",
+              "signal"
+            ]
+          ],
+          [
+            "open_rule",
+            [
+              "transmit(?x, ?y)",
+              "=>",
+              "trigger(?x, ?y)"
+            ]
+          ],
+          [
+            "open_yes",
+            [
+              "trigger",
+              "radio",
+              "signal"
+            ]
+          ]
+        ],
+        "receipt": false
+      }
+    ],
+    "deep_core_truth": 1,
+    "plan_language47": {
+      "has_request": false,
+      "result": {
+        "status": "unsupported"
+      }
+    },
+    "trace47_proof": "Public V47 proof method absent",
+    "report_model_is_live": true,
+    "no_global_mutation": true
+  }
+}

@@ -1,0 +1,389 @@
+HARMONIC AI V57 — EXPERT SOURCE AND RUNTIME REVIEW
+4 December 2026 · CPU runtime · Experience Discovery Upgrade
+
+Executive assessment
+====================
+
+Harmonic V57 is a working hybrid AI engine for grounded interpretation,
+scoped reasoning, and bounded concept induction. Its most reliable layer
+is symbolic execution after the meaning and evidence scope of the input
+have been established. The independent solver agreed with that layer on
+all 240 generated relational worlds and 6,000 ground queries. The natural
+language boundary is considerably less reliable. On 18 fresh unfamiliar
+wording cases, the automatic typed parser found the intended frame 5 times,
+and the lexical review included it within five options 11 times.
+
+The high-priority defect is that a negative, reported, or merely proposed
+event can enter a completed-event proof on legacy-compatible language
+routes. The tests also reproduced disagreement over repeated role
+bindings, a stale confirmation that cancels a current review, and an
+irrelevant contradiction that blocks a separate supported conclusion.
+These are integration boundaries between components, even though all 12
+bundled audit commands exited successfully.
+
+1. What was actually tested
+===========================
+
+The source was extracted from Harmonic_AI_V57_Experience_Discovery_Upgrade.zip.
+ZIP CRC and SHA-256 verification passed for all 155 manifest entries. The
+released checkpoint had the same SHA-256 as the user's original uploaded
+V57 checkpoint, and native save-and-load preserved all stock knowledge
+fields in the full replay. The upgrade is in the source, its proof and
+learning routes, and the data it adds to the distribution.
+
+The independent tests used newly generated or newly written cases. The
+symbolic oracle uses exhaustive grounding and repeated set expansion.
+It shares the tested model's atom format and rule definitions and uses
+its own substitution and fixed-point implementation. The temporal
+oracle computes the latest state and exact-time events from structured
+inputs before rendering those inputs into sentences. The concept oracle
+constructs the expected bindings before turning loans and wrong-identity
+variants into text. These are controlled tests with known answers and
+specific evidence scopes.
+
+Archive SHA-256
+a60eb5c26ac15d9aeb792551d80a1d9ac153c6b11f9b182987aed87183b3ef2e
+
+Startup checkpoint SHA-256
+0e664cabe55e12e850fb2ce511033f85be31b6e2affb2add6c3baff36969a8ad
+
+2. How V57 works
+===============
+
+Text takes one of several routes through HarmonicV57.chat. Document
+questions enter a document compiler. Passage questions can enter the
+typed grammar, the open-relation compiler, the adaptive temporal
+compiler, or a reviewed learned-concept route. The prefix and active
+session affect route choice. Other requests can reach inherited reading,
+dialogue, mathematical, and scientific tools. This routing explains
+why equivalent inputs can behave differently under "Reason from this"
+and "Understand passage".
+
+Surface form and grounding
+--------------------------
+
+The typed parser recognizes operations such as giving, holding,
+placement, quantities, class membership, and properties. Neural
+components can score the operation and candidate entity spans. Exact
+grammars and reviewed paraphrases contribute additional candidates. The
+open-relation compiler can copy an unfamiliar predicate from a simple
+sentence, assign subject and object spans, and normalize inflection. A
+copied predicate is usable in source-local relations. Establishing that
+two predicates mean the same thing requires further evidence or review.
+
+The lexical review layer retrieves WordNet senses and aligns unfamiliar
+wording with reviewed frames, including argument order. It merges those
+candidates with alternatives from the inherited learned lattice. Valid
+role spans and scope checks restrict ordinary candidates. A ranking
+score is a heuristic preference. The score carries no calibrated
+probability that a real event occurred.
+
+The immediate execution path is therefore hybrid. V52 and V55 have
+small neural encoders, spatial/token features, convolutional layers, and
+GRU variants. The V57 discourse ranker is a six-coefficient advisory
+model. Its synthetic holdout measures a candidate preference task. The
+source also contains inherited conventional scaled-dot-product
+attention, angular attention, and hybrid attention experiments, and the
+V25 compiler uses hybrid blocks. The V57 passage, document and concept
+proof paths use neural assistance for interpretation and structured
+programs for execution.
+
+Evidence scope and discourse
+----------------------------
+
+Compiled meaning gets an evidence scope. Time, attribution, modality
+and domain can change which facts and rules participate. A state with
+an explicit timestamp can persist until its latest applicable update.
+An ordinary event contributes at its stated time. Both signs at one
+scope can remain visible. A report can answer a question about its
+speaker's account while contributing nothing to the unqualified claim.
+Pronouns generally need a unique compatible local antecedent. Clause
+and document provenance survives into proof steps.
+
+Documents have their own structure and guards. The compiler tracks
+sections, selected reports, source lines, local names and reviewed
+definitions. It can ground some terms from a local definition or a
+corroborating restatement. The proof engine selects a demand slice
+using the query and rules. An unresolved sentence in selected evidence
+can leave a provisional proof and prevent confirmation. Trust in the
+source remains a judgment outside the executor.
+
+Symbolic execution, cross-check and review
+------------------------------------------
+
+An observation becomes a signed relation with ordered arguments. Rules
+connect those arguments through shared logical variables. The V56
+agenda engine indexes facts by relation, arity and sign, and uses
+bound-argument indexes to reduce joins. It computes the closure within
+configured limits. It stores a witness proof and its evidence or rule
+receipts for each fact. The tiny-program V55 route and V57 predicate
+slicing are other execution choices. V29 can separately compile and
+check an isolated program. V29 has different contradiction semantics,
+so the system can return two signed structured proofs without claiming
+V29 independently checked a contradictory world.
+
+The session exposes a proposed result and a confirmation token. Review
+of a joint interpretation selects a complete interpretation world
+before ordinary confirmation. The "Why?" response is assembled from
+stored support, including source clauses and learned-rule receipts
+where available. Cross-engine agreement confirms execution on compiled
+premises. The correctness of those premises depends on grounding.
+
+New executable concept discovery
+--------------------------------
+
+The new path begins with grounded episodes marked as instances or
+contrasts. Participants need no ordered list. The learner chooses a
+small positive graph, enumerates bounded connected subgraphs, replaces
+entity names with canonical logical variables, and tests which
+conjunctions separate positive and negative episodes. Prior accepted
+rules can contribute facts during this search. A single-fact shortcut or
+several surviving rules can block commitment. A rule must pass a
+separate split with fresh entities. The V56 and V29 engines must agree
+on its full projected set of bindings in those worlds.
+
+A successful rule receives a stable concept ID. It can be matched in
+new passages, used as a premise in another learned concept, and linked
+to reviewed English question wording for use in passage and document
+reasoning. Lessons and receipts are written to the optional experience
+checkpoint field and replayed on load. Existing training requires
+grounded primitives and episode feedback. It learns connected
+conjunctions of up to five facts and exposes two to four roles in a
+single selected evidence scope. Alternate disjunctive paths and
+cross-time ordering sit outside that language.
+
+3. Shipped suites replayed on the current ZIP
+============================================
+
+Suite                              Fresh result
+Full checkpoint and legacy math    10/10
+Native V57 integration              333/333
+Inherited checks                    1,035/1,035
+Selective temporal oracle           240/240
+English reasoning                   55/55
+Document reasoning                  201/201
+Meaning and persistence             36/36 cases and 9/9 durable checks
+Lexical review                      8/8 workflow checks
+Earlier concept learning            404/404
+Role-free discovery                 19/19
+Unit tests and V47 migration        40/40
+Language-transfer audit              Passed its assertions
+
+The language-transfer audit includes 44/44 controlled construction
+cases, 0/12 accepted on its separate unprimed wording cases, and 2/24
+automatic interpretations on supported archived wording. Its scope
+controls rejected all 16. Those are separate measures from candidate
+rank. On the archived lexical audit, the latest reviewer placed the
+right frame first in 13/24 and within five in 18/24. The tests overlap
+and represent different evidence conditions. Summing their passes
+would produce an uninformative single score.
+
+4. Independent experiments
+===========================
+
+Signed deduction and proof receipts
+-----------------------------------
+
+240/240 generated closures matched the brute-force oracle. Reversing
+rule order and shuffling observations preserved closure on 240/240.
+The test inspected 6,000 queries and their stored proof paths. Expected
+verdicts were 792 supported, 840 refuted, 608 conflicted, and 3,760
+unknown. V29's complete projection agreed on all 48 additionally
+checked consistent worlds. Tight fact and work limits both returned
+"incomplete". Rules exercised signed inputs, recursion, diagonal
+variables, a literal constant, and disjoint body components.
+
+Temporal, document and checkpoint behavior
+------------------------------------------
+
+The full public passage entry point agreed with the new temporal oracle
+on 107/108 generated histories. It returned an indeterminate answer in
+the one valid negative case described in finding 2. The controlled
+document test had 4/4 correct readings and checked citations for both
+speaker-specific accounts. A corrupt checkpoint was rejected and
+preserved both the previous learning state and a pending review token.
+
+Learned bindings and training sensitivity
+-----------------------------------------
+
+V57 matched the exact oracle tuples on all 72 fresh loan passages. The
+test covered 47 actual bindings across the scenes and 37 passages
+without a match. Wrong links changed ownership, item, recipient or
+handoff, or omitted a required obligation. It used no participant names
+from the training fixture. All 24 name permutations gave the same
+canonical pattern in the symbolic induction test.
+
+With randomly distributed irrelevant observations, the expected rule
+was the unique survivor in 74/96 training families. The remaining 22
+had several surviving candidates, including one family with a
+single-fact shortcut. Supplying one positive per family without the
+irrelevant observation uniquely recovered the target in 96/96. This
+shows the value of deliberately varied evidence. The solver is
+resolving what the examples establish, which can differ from the
+intended rule when examples carry incidental correlations.
+
+Two deliberately distinct alternatives for the same outcome produced
+zero conjunctions. The same facts in different orders also produced
+zero separating conjunctions. A noisy positive world with 19 facts
+hit the configured 18-fact seed budget. These controls show the limits
+of the learned representation and the search, independently of how
+well the engine parses a sentence.
+
+Fresh wording
+-------------
+
+On six routine typed examples, the automatic parser found 5 correct
+frames and abstained on one. The reviewer ranked the correct frame
+first in 4/6 and within five in 6/6. On 18 deliberately unfamiliar
+examples, automatic interpretation was correct in 5/18, and the
+reviewer achieved 8/18 at first position and 11/18 within five. The
+automatic parser abstained on the other 13, with no wrong automatic
+frame accepted on this particular 18-case set. Misses include a
+compound handoff with a possessive, "taken into custody", and an
+indirect location question. These are small authored probes, mixing
+lexical and structural challenge.
+
+5. Actionable findings ordered by impact
+========================================
+
+1. High — Nonasserted events can become confirmed facts on legacy routes.
+
+The "Understand passage" entry point withheld a custody answer on all
+20 negative controls. The standalone wording API nevertheless suggested
+the exact completed give event on 6/20. On "came close to giving" it
+offered an extra malformed subject such as "lina came close". The
+route comparison found that V53 directly proposed the recipient for
+two near-misses and returned selectable interpretations that led to
+eight confirmed false custody answers. The ordinary "Reason from this"
+conversation route produced four confirmed false custody answers after
+explicitly selecting the misleading interpretation. These counts are
+per route on the same cases and overlap.
+
+Adaptive passage reasoning and generic document reasoning withheld
+custody answers on these negatives. In this setup they also abstained
+on the positive transfer control; the typed and conversational routes
+answered that control. Evaluate admission and positive coverage
+together when sharing the guards across routes.
+
+Examples include "Lina declined to give", "Lina was supposed to give",
+"Lina has yet to give", "Lina almost gave", and an unqualified question
+using an attributed sentence. A typed proof can follow faithfully from
+a wrongly admitted premise.
+Find the shared admission boundary around reason53, the inherited
+semantic53 alternative generator, and joint review selection. Scope
+checks should classify whole events and their embedding clauses before
+either an exact or proposed predicate can enter a proof world. Modal
+probes should reach final confirmation in the regression suite.
+
+Relevant source anchors
+harmonic_ai_v57.py:11699  reason53
+harmonic_ai_v57.py:11730  choose_joint53
+harmonic_language/lexical_intent57.py:239  eligible
+harmonic_language/lexical_intent57.py:310  combined
+
+2. Medium — An unrelated contradiction can suppress a supported answer.
+
+In the time-4 passage, the technician explicitly does not monitor the
+pump. Adding two contradictory statements about an operator and a
+relay makes the passage route return uncertain. The same occurs when
+the irrelevant relation is "inspects" rather than "monitors". The
+document route answers "no" on both controls with native truth -1.
+Moving the unrelated conflict to time 2 restores the passage answer.
+
+The passage executor uses a query-predicate slice for structured proof
+but sends the larger scoped input to its native checker. The native
+checker can reject that larger program before returning the query's
+truth. The document route narrows native verification with a demand
+slice. A common relevance contract for the two verifiers would retain
+proof isolation without silently ignoring a contradiction that can
+actually influence the target.
+
+Relevant source anchor
+harmonic_language/discourse57.py:58  focused
+harmonic_language/document_reasoning57.py:449  demand_slice
+
+3. Medium — Discovery and direct proof disagree about repeated roles.
+
+For a four-role inspection pattern, "The mounting plate attached the
+red tag. The red tag identifies the relay. The mounting plate inspected
+the relay." yielded a proven tuple containing "mounting plate" twice.
+The explicitly parameterized proof API rejected that same tuple because
+participant roles require distinct entities. The reviewed English
+resolver also screens repeated role values. Both projection engines
+allow variable equality unless constraints rule it out. The relation
+needs one role-equality policy shared by enumeration, explicit proof,
+composition and question resolution.
+
+Relevant source anchors
+harmonic_language/experience57.py:66  parse_participants
+harmonic_language/experience57.py:495  match_pattern
+harmonic_language/conversation57.py:191  Context.resolve
+
+4. Medium — A stale confirmation cancels a valid current review.
+
+The test created preview A, then preview B for the same question. A
+late confirmation with A's old token was rejected, but also cleared
+B. The valid token for B then failed. confirm51 clears pending state
+before validating the token. A token mismatch should preserve the
+active review. Successful consumption and explicit cancellation are
+separate state changes.
+
+Relevant source anchor
+harmonic_ai_v57.py:11795  confirm51
+
+5. Low — The original reproduction guide names missing release scripts.
+
+README_V57.md refers to audit57_inherited.py, build57.py and
+verify_release57.py, which are absent from the current 155-file
+distribution. The runnable current commands include audit55.py,
+verify_full57.py and the focused audit scripts from README.md. The
+historical guide should direct readers to the exact archived source
+and distinguish it from the current packaged reproduction.
+
+6. Performance and readiness
+=============================
+
+The full CPU run reported checkpoint load at about 48 seconds from
+process start through initialization and replay. A separate measured
+public audit recorded about 49 seconds for replay on its access path.
+Treat both as local measurements with concurrent tests and one
+environment. The shipped query-slice benchmark measured about 27.56 ms
+for full relational closure versus 4.62 ms for the focused closure on
+a constructed graph. Work fell from 11,244 to 1,874 recorded operations.
+That is about 6x for this isolated closure benchmark.
+
+The separate end-to-end document probe returned the correct answer at
+20, 80, 180 and 360 sentences. Median question times over two repeats
+were about 0.62, 1.14, 2.09 and 3.67 seconds on this machine. The proof
+used one relevant fact each time. The repeated filler gives a
+controlled comparison of source reading and proof slicing cost.
+
+The scalable part today is proof over already grounded, bounded facts.
+Robust natural language requires that the same semantic decision and
+review contract hold on every available route. The first correctness
+priority is the modal-admission defect, followed by scope-consistent
+native verification, role identity, and review state. A broad AI
+claim would need independently collected language tasks that score
+automatic accuracy, abstention, false admission after review, and
+proof validity separately. The current evidence supports a verifiable
+domain engine and a research platform for weakly supervised discovery.
+
+Evidence and local reproduction
+===============================
+
+The evidence bundle includes fresh shipped-suite logs, their selected
+machine-readable outputs, the manifest verification record and the
+independent tests. Extract a separate copy of the V57 runtime before
+running tests. With its CPU Python dependencies installed, run from
+the evidence bundle directory, replacing RUNTIME with the extracted
+directory path.
+
+  python v57_expert_core.py RUNTIME independent_core.json
+  python v57_expert_induction.py RUNTIME independent_induction.json
+  python v57_expert_public.py RUNTIME independent_public.json
+  python v57_expert_routes.py RUNTIME route_controls.json
+
+The independent scripts record positive and negative findings in JSON.
+Their exit status identifies interruptions, while measured discrepancies
+are presented in the result data. The audit ran on a clean extraction of
+the released source.

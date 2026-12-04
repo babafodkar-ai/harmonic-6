@@ -1,0 +1,467 @@
+{
+  "reviewed_runtime": "Harmonic_AI_V55_Integrated_Upgrade.zip",
+  "verified_runtime_payload_files": 72,
+  "changed_runtime_files": 0,
+  "probe_method": "Single Windows CPU native V55 session, turns sequential within each dialogue and isolated by closing passage mode before each dialogue. These purpose-built probes identify architecture boundaries and do not estimate accuracy.",
+  "source_map": {
+    "native routing": "harmonic_ai_v55.py:11305, 12281, 12517",
+    "specialized goal planner": "harmonic_ai_v55.py:7048",
+    "review and independent execution": "harmonic_ai_v55.py:11460, 11671",
+    "checkpoint": "harmonic_ai_v55.py:12469",
+    "typed reference resolution": "harmonic_language/semantic52.py:255",
+    "typed projection": "harmonic_language/bridge54.py:74",
+    "source and time scoping": "harmonic_language/semantic55.py:89",
+    "open binary closure and all-clauses gate": "harmonic_language/core55.py:158, 189",
+    "stored document retrieval": "harmonic_language/understanding50.py:111",
+    "rule induction": "harmonic_language/induction55.py:28, 52"
+  },
+  "probes": [
+    {
+      "test": "native science and follow-up style",
+      "turns": [
+        {
+          "input": "How much energy does the circuit use in joules?",
+          "output": {
+            "status": "derived",
+            "reply": "circuit: energy = 30 J (conditional on supplied measurements and laws).",
+            "value": "30"
+          }
+        },
+        {
+          "input": "Why?",
+          "output": {
+            "status": "derived",
+            "reply": "circuit: energy = 30 J (conditional on supplied measurements and laws).\nEvidence and rules:\n- power = voltage * current\n- energy = power * duration",
+            "value": "30"
+          }
+        },
+        {
+          "input": "Explain the same calculation to a 10-year-old in three bullets.",
+          "output": {
+            "status": "uncertain",
+            "reason": "No supported trainable interpretation; no knowledge mutation."
+          }
+        }
+      ]
+    },
+    {
+      "test": "two operations in one request",
+      "turns": [
+        {
+          "input": "How much energy does the circuit use in joules, and where is Mira?",
+          "output": {
+            "status": "uncertain",
+            "reply": "I cannot establish a unique meaning for this statement.",
+            "reason": "no established semantic structure"
+          }
+        }
+      ]
+    },
+    {
+      "test": "complete natural input without passage mode",
+      "turns": [
+        {
+          "input": "The clerk fills the form in. Does the clerk fill in the form?",
+          "output": {
+            "status": "uncertain",
+            "reason": "No supported trainable interpretation; no knowledge mutation."
+          }
+        }
+      ]
+    },
+    {
+      "test": "same question with passage mode",
+      "turns": [
+        {
+          "input": "Reason from this: The clerk fills the form in.",
+          "output": {
+            "status": "ok",
+            "reply": "I will investigate the supplied passage. Ask a question; the interpreted clauses are subject to review."
+          }
+        },
+        {
+          "input": "Does the clerk fill in the form?",
+          "output": {
+            "status": "semantic_review",
+            "reply": "Proposed source-local result: yes. Review the interpreted clauses before confirming. Evidence scope: ['asserted', ''].",
+            "candidate": {
+              "value": "yes",
+              "truth": 1,
+              "route": "scoped_semantics55",
+              "evidence_scope": [
+                "asserted",
+                ""
+              ],
+              "native_truth_values": [
+                1
+              ],
+              "excluded_source_indices": []
+            },
+            "frames": [
+              [
+                "open_pos",
+                [
+                  "fill in",
+                  "clerk",
+                  "form"
+                ]
+              ],
+              [
+                "open_yes",
+                [
+                  "fill in",
+                  "clerk",
+                  "form"
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "input": "confirm interpretation",
+          "output": {
+            "status": "reviewed_inference",
+            "reply": "Under the reviewed ['asserted', ''] evidence scope, the proposed answer is yes. No conclusion is asserted outside this scope.",
+            "value": "yes",
+            "truth": 1
+          }
+        },
+        {
+          "input": "Why?",
+          "output": {
+            "status": "inferred",
+            "reply": "For the unqualified evidence. Source clause 1: \"The clerk fills the form in.\"",
+            "value": "yes",
+            "truth": 1
+          }
+        }
+      ]
+    },
+    {
+      "test": "multi-turn correction in the same passage",
+      "turns": [
+        {
+          "input": "Reason from this: Mira holds the book. Mira is in the hall.",
+          "output": {
+            "status": "ok",
+            "reply": "I will investigate the supplied passage. Ask a question; the interpreted clauses are subject to review."
+          }
+        },
+        {
+          "input": "Where is the book?",
+          "output": {
+            "status": "semantic_review",
+            "reply": "Proposed source-local result: hall. Review the interpreted clauses before confirming.",
+            "candidate": {
+              "value": "hall",
+              "route": "typed_event_graph"
+            },
+            "frames": [
+              [
+                "hold",
+                [
+                  "mira",
+                  "book"
+                ]
+              ],
+              [
+                "locate",
+                [
+                  "mira",
+                  "hall"
+                ]
+              ],
+              [
+                "where",
+                [
+                  "book"
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "input": "confirm interpretation",
+          "output": {
+            "status": "reviewed_inference",
+            "reply": "Under the reviewed interpretation, the answer is hall. This conclusion is relative to the supplied passage, not independently verified fact.",
+            "value": "hall"
+          }
+        },
+        {
+          "input": "Correction: Mira is in the office.",
+          "output": {
+            "status": "uncertain",
+            "reason": "No supported trainable interpretation; no knowledge mutation."
+          }
+        },
+        {
+          "input": "Where is the book?",
+          "output": {
+            "status": "unknown",
+            "reply": "That is not established by the available observations.",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "test": "same-scope typed/open bridge control",
+      "passage": "At time 1, The classification of field scanner is radio. At time 1, The radio transmits the signal. At time 1, The signal triggers the alarm. At time 1, For every X, Y, Z: if X is classed as a Y and Y activates Z then X activates Z.",
+      "question": "At time 1, Does the field scanner activate the alarm?",
+      "output": {
+        "status": "semantic_review",
+        "reply": "Proposed source-local result: yes. Review the interpreted clauses before confirming. Evidence scope: ['time', '1'].",
+        "candidate": {
+          "value": "yes",
+          "truth": 1,
+          "route": "scoped_semantics55",
+          "evidence_scope": [
+            "time",
+            "1"
+          ],
+          "native_truth_values": [
+            1
+          ],
+          "excluded_source_indices": []
+        },
+        "frames": [
+          [
+            "open_pos",
+            [
+              "typed:member",
+              "field scanner",
+              "radio"
+            ]
+          ],
+          [
+            "open_pos",
+            [
+              "transmit",
+              "radio",
+              "signal"
+            ]
+          ],
+          [
+            "open_pos",
+            [
+              "trigger",
+              "signal",
+              "alarm"
+            ]
+          ],
+          [
+            "open_rule",
+            [
+              "typed:member(?x, ?y)",
+              "activ(?y, ?z)",
+              "=>",
+              "activ(?x, ?z)"
+            ]
+          ],
+          [
+            "learned_rule",
+            [
+              "transmit(?x, ?y)",
+              "trigger(?y, ?z)",
+              "=>",
+              "activ(?x, ?z)"
+            ]
+          ],
+          [
+            "open_yes",
+            [
+              "activ",
+              "field scanner",
+              "alarm"
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "test": "temporal persistence is explicitly absent",
+      "passage": "At time 1: The technician shuts down the fan. At time 3: The technician does not shut down the fan.",
+      "question": "At time 2: Does the technician shut down the fan?",
+      "output": {
+        "status": "uncertain",
+        "reply": "The passage does not establish evidence in that scope.",
+        "reason": "no evidence in requested scope"
+      }
+    },
+    {
+      "test": "reported claim and time qualifier in same sentence",
+      "passage": "According to Ada: At time 1: The technician shuts down the fan.",
+      "question": "According to Ada: At time 1: Does the technician shut down the fan?",
+      "output": {
+        "status": "uncertain",
+        "reply": "Cannot establish scoped meaning: nested scope not supported",
+        "reason": "nested scope not supported"
+      }
+    },
+    {
+      "test": "material implication with an uncompiled distractor",
+      "passage": "The radio transmits the signal. The signal triggers the alarm. The spare switch might be broken.",
+      "question": "Does the radio activate the alarm?",
+      "output": {
+        "status": "uncertain",
+        "reply": "I cannot establish a complete open-relation interpretation: unresolved premise: The spare switch might be broken.",
+        "reason": "unresolved premise: The spare switch might be broken.",
+        "frames": [
+          [
+            "open_pos",
+            [
+              "transmit",
+              "radio",
+              "signal"
+            ]
+          ],
+          [
+            "open_pos",
+            [
+              "trigger",
+              "signal",
+              "alarm"
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "test": "same implication without uncompiled distractor",
+      "passage": "The radio transmits the signal. The signal triggers the alarm.",
+      "question": "Does the radio activate the alarm?",
+      "output": {
+        "status": "semantic_review",
+        "reply": "Proposed source-local result: yes. Review the interpreted clauses before confirming. Evidence scope: ['asserted', ''].",
+        "candidate": {
+          "value": "yes",
+          "truth": 1,
+          "route": "scoped_semantics55",
+          "evidence_scope": [
+            "asserted",
+            ""
+          ],
+          "native_truth_values": [
+            1
+          ],
+          "excluded_source_indices": []
+        },
+        "frames": [
+          [
+            "open_pos",
+            [
+              "transmit",
+              "radio",
+              "signal"
+            ]
+          ],
+          [
+            "open_pos",
+            [
+              "trigger",
+              "signal",
+              "alarm"
+            ]
+          ],
+          [
+            "learned_rule",
+            [
+              "transmit(?x, ?y)",
+              "trigger(?y, ?z)",
+              "=>",
+              "activ(?x, ?z)"
+            ]
+          ],
+          [
+            "open_yes",
+            [
+              "activ",
+              "radio",
+              "alarm"
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "test": "clause budget before reasoning",
+      "passage": "The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal. The radio transmits the signal.",
+      "question": "Does the radio transmit the signal?",
+      "output": {
+        "status": "uncertain",
+        "reply": "Cannot establish scoped meaning: source clause budget",
+        "reason": "source clause budget"
+      }
+    },
+    {
+      "test": "cross-document synthesis in chat",
+      "turns": [
+        {
+          "input": "Ask my sources: Using Lab note A and Lab note B together, does the radio activate the alarm?",
+          "output": {
+            "status": "unknown",
+            "reply": "I could not establish sufficiently specific evidence in the selected source."
+          }
+        }
+      ]
+    },
+    {
+      "test": "manual evidence assembly control",
+      "passage": "The radio transmits the signal. The signal triggers the alarm.",
+      "question": "Does the radio activate the alarm?",
+      "output": {
+        "status": "semantic_review",
+        "reply": "Proposed source-local result: yes. Review the interpreted clauses before confirming. Evidence scope: ['asserted', ''].",
+        "candidate": {
+          "value": "yes",
+          "truth": 1,
+          "route": "scoped_semantics55",
+          "evidence_scope": [
+            "asserted",
+            ""
+          ],
+          "native_truth_values": [
+            1
+          ],
+          "excluded_source_indices": []
+        },
+        "frames": [
+          [
+            "open_pos",
+            [
+              "transmit",
+              "radio",
+              "signal"
+            ]
+          ],
+          [
+            "open_pos",
+            [
+              "trigger",
+              "signal",
+              "alarm"
+            ]
+          ],
+          [
+            "learned_rule",
+            [
+              "transmit(?x, ?y)",
+              "trigger(?y, ?z)",
+              "=>",
+              "activ(?x, ?z)"
+            ]
+          ],
+          [
+            "open_yes",
+            [
+              "activ",
+              "radio",
+              "alarm"
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
